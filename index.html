@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FireworksHDR</title>
+  </head>
+  <body>
+    <canvas id="app" aria-label="FireworksHDR WebGPU canvas"></canvas>
+    <div id="visual-layer" aria-hidden="true"></div>
+    <section class="status-probe" aria-hidden="true">
+      <span id="gpu-status">Booting</span>
+      <span id="hdr-status">HDR unknown</span>
+      <span id="particle-status">Particles 0</span>
+      <span id="instruction-status">Instructions 0</span>
+      <span id="burst-status">Burst ready</span>
+      <span id="key-status">Key A-Z ready</span>
+    </section>
+    <section class="launch-bar" aria-label="Firework launcher">
+      <button id="burst-button" type="button">Launch random firework</button>
+      <label class="auto-toggle">
+        <input id="auto-launch-toggle" type="checkbox" checked />
+        <span>Auto launch</span>
+      </label>
+      <span>or use your A through Z keys on the keyboard to launch fireworks</span>
+    </section>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

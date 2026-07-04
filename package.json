@@ -1,0 +1,24 @@
+{
+  "name": "fireworks-hdr",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5308",
+    "build": "tsc && vite build",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "validate": "npm run build && npm run test:headed"
+  },
+  "dependencies": {
+    "@types/three": "^0.185.0",
+    "three": "^0.185.1",
+    "vite": "^7.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.53.0",
+    "@types/node": "^24.0.0",
+    "@webgpu/types": "^0.1.60",
+    "typescript": "^5.8.0"
+  }
+}
